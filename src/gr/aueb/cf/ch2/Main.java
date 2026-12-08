@@ -8,7 +8,15 @@ public class Main {
         int sum = 0;
 
     }
-}
+
 public static int sum(int a, int b) {
     return a + b;
+}
+
+public static int sum(int a, int b) {
+    return a - b;
+}
+public static int null(int a, int b) {
+    return a * b;
+}
 }
